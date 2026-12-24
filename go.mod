@@ -2,7 +2,7 @@ module github.com/josh/plex-index
 
 go 1.26.0
 
-require github.com/parquet-go/parquet-go v0.34.0
+require github.com/parquet-go/parquet-go v0.34.1
 
 require (
 	github.com/andybalholm/brotli v1.3.0 // indirect
