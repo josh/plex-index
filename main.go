@@ -305,9 +305,7 @@ func (p plex) provider(ctx context.Context, baseURL, path string, query url.Valu
 	if err != nil {
 		return nil, err
 	}
-	for k, v := range header {
-		req.Header[k] = v
-	}
+	maps.Copy(req.Header, header)
 	req.Header.Set("Accept", "application/json")
 	req.Header.Set("X-Plex-Provider-Version", "7.2.0")
 	return fetch(req, timeout)
